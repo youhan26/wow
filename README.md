@@ -1,6 +1,8 @@
+
+
 # wow
 Inspired by Dva.  
-basic package based on reudx, redux-observable.
+basic package based on redux, redux-observable.
 support react and react-native.
 
 #### compared to dva：
